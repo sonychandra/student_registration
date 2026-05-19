@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <div class="row">
+            <div class="label">Roll no. :</div>
+            <input type="text">
+        </div>
+
+        <div class="row">
+            <div class="label">Student name :</div>
+            <input type="text" placeholder="First Name" class="name-box">
+            <span class="dash-separator">-</span>
+            <input type="text" placeholder="Last Name" class="name-box">
+        </div>
+
+        <div class="row">
+            <div class="label">Father's name :</div>
+            <input type="text">
+        </div>
+
+        <div class="row">
+            <div class="label">Date of birth :</div>
+            <input type="text" placeholder="Day" class="small">
+            <span class="dash-separator">-</span>
+            <input type="text" placeholder="Month" class="small">
+            <span class="dash-separator">-</span>
+            <input type="text" placeholder="Year" class="small">
+            <span class="dob-format">
+                (DD-MM-YYYY)
+            </span>
+        </div>
+
+        <div class="row">
+            <div class="label">Mobile no. :</div>
+            <input type="text" value="+91" class="mobile">
+            <span class="dash-separator">-</span>
+            <input type="text" class="mobile-num-box">
+        </div>
+
+        <div class="row">
+            <div class="label">Email id :</div>
+            <input type="email">
+        </div>
+
+        <div class="row">
+            <div class="label">Password :</div>
+            <input type="password">
+        </div>
+
+        <div class="row">
+            <div class="label">Gender :</div>
+            <input type="radio" name="gender"> Male
+            <span class="gender-gap"></span>
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <div class="row">
+            <div class="label">Department :</div>
+            <input type="checkbox"> CSE
+            <span class="dept-gap"></span>
+            <input type="checkbox"> IT
+            <span class="dept-gap"></span>
+            <input type="checkbox"> ECE
+            <span class="dept-gap"></span>
+            <input type="checkbox"> Civil
+            <span class="dept-gap"></span>
+            <input type="checkbox"> Mech
+        </div>
+
+        <div class="row">
+            <div class="label">Course :</div>
+
+            <select>
+                <option>
+                    ---------------- Select Current Course ----------------
+                </option>
+
+                <option>CSE</option>
+                <option>EEE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <div class="label">Student photo :</div>
+
+            <input type="file">
+        </div>
+
+        <div class="row">
+            <div class="label">City :</div>
+
+            <input type="text">
+        </div>
+
+        <div class="row">
+            <div class="label">Address :</div>
+
+            <textarea></textarea>
+        </div>
+
+        <div class="btn">
+            <button type="submit">Register</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

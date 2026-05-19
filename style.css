@@ -1,0 +1,99 @@
+body{
+    background:#f8dede;
+    font-family:"Times New Roman", serif;
+}
+
+.container{
+    width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    font-size:55px;
+    margin-bottom:40px;
+    font-weight:bold;
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.label{
+    width:250px;
+    font-size:22px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select{
+    width:560px;
+    padding:10px;
+    font-size:18px;
+    border:1px solid #999;
+    background:white;
+}
+
+.small{
+    width:90px !important;
+}
+
+.mobile{
+    width:60px !important;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    transform:scale(1.2);
+    margin-right:8px;
+}
+
+.btn{
+    text-align:center;
+    margin-top:20px;
+}
+
+button{
+    padding:8px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* --- ইনলাইন স্টাইল থেকে আলাদা করা নতুন সিএসএস ক্লাসসমূহ --- */
+
+.name-box {
+    width: 260px;
+}
+
+.dash-separator {
+    margin: 0 10px;
+}
+
+.dob-format {
+    margin-left: 15px;
+    font-size: 18px;
+}
+
+.mobile-num-box {
+    width: 480px;
+}
+
+.gender-gap {
+    margin-left: 20px;
+}
+
+.dept-gap {
+    margin-left: 15px;
+}
+
+
